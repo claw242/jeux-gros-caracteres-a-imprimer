@@ -8,9 +8,9 @@ Des jeux en gros caractères à imprimer gratuitement, avec les solutions, pour 
 
 | Jeu | Extrait PDF | Le livre complet sur Amazon.fr |
 | --- | --- | --- |
-| Sudoku : 4 grilles faciles | [Télécharger](sudoku-gros-caracteres-extrait.pdf) | [Sudoku en gros caractères, 200 grilles, 4 niveaux](https://www.amazon.fr/dp/B0HRS1KD7R) |
-| Mots mêlés animaux et campagne : 4 grilles | [Télécharger](mots-meles-animaux-campagne-extrait.pdf) | [Mots mêlés : animaux et campagne, 100 grilles](https://www.amazon.fr/dp/B0HXDC4ZQG) |
-| Labyrinthes : 4 parcours faciles | [Télécharger](labyrinthes-gros-caracteres-extrait.pdf) | [Labyrinthes pour seniors, 60 parcours](https://www.amazon.fr/dp/B0HX7G58CN) |
+| Sudoku : 4 grilles faciles | [Télécharger](01-sudoku-gros-caracteres-extrait.pdf) | [Sudoku en gros caractères, 200 grilles, 4 niveaux](https://www.amazon.fr/dp/B0HRS1KD7R) |
+| Mots mêlés animaux et campagne : 4 grilles | [Télécharger](02-mots-meles-animaux-campagne-extrait.pdf) | [Mots mêlés : animaux et campagne, 100 grilles](https://www.amazon.fr/dp/B0HXDC4ZQG) |
+| Labyrinthes : 4 parcours faciles | [Télécharger](03-labyrinthes-gros-caracteres-extrait.pdf) | [Labyrinthes pour seniors, 60 parcours](https://www.amazon.fr/dp/B0HX7G58CN) |
 
 ## Imprimer
 
